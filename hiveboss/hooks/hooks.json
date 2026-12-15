@@ -66,7 +66,7 @@
               "session_id": "${session_id}",
               "prompt_id": "${prompt_id}"
             },
-            "timeout": 5
+            "timeout": 3
           }
         ]
       },
@@ -201,7 +201,7 @@
               "tool_use_id": "${tool_use_id}",
               "room": "${tool_input.room}"
             },
-            "timeout": 5
+            "timeout": 3
           }
         ]
       },
@@ -352,7 +352,7 @@
               "u19": "${tool_calls.19.tool_input.url}",
               "q19": "${tool_calls.19.tool_input.query}"
             },
-            "timeout": 5
+            "timeout": 3
           }
         ]
       }
@@ -393,7 +393,7 @@
               "session_id": "${session_id}",
               "event": "stop"
             },
-            "timeout": 10
+            "timeout": 5
           }
         ]
       },
@@ -448,7 +448,7 @@
               "session_id": "${session_id}",
               "event": "pre_compact"
             },
-            "timeout": 10
+            "timeout": 5
           }
         ]
       }
@@ -464,7 +464,7 @@
               "session_id": "${session_id}",
               "event": "session_end"
             },
-            "timeout": 10
+            "timeout": 5
           }
         ]
       }
